@@ -18,7 +18,7 @@ li { margin: 0.3rem 0; }
 <body>
 <main>
 <h1>Tipstone Privacy Policy</h1>
-<p class="date">Effective date: 29 October 2026</p>
+<p class="date">Effective date: 13 November 2026</p>
 <p>Tipstone ("the app") is made by Ola Lindsten ("we", "us"). This policy explains what information the app uses, why, and the choices you have.</p>
 <h2 id="summary">Summary</h2>
 <ul>
@@ -26,7 +26,8 @@ li { margin: 0.3rem 0; }
 <li>Your game progress stays on your device. We do not run any server and do not receive it.</li>
 <li>The app shows ads from Google AdMob. Google may collect device information to show and measure ads, within the choices you make in the consent and tracking prompts.</li>
 <li>In-app purchases go through Apple or Google and are managed by RevenueCat. We never see your payment details.</li>
-<li>If the app crashes, Firebase Crashlytics receives a crash report so we can fix the bug. We do not use analytics.</li>
+<li>If the app crashes, Firebase Crashlytics receives a crash report so we can fix the bug.</li>
+<li>Google Analytics for Firebase receives anonymous gameplay events (for example "level 12 completed in 40 seconds") so we can see where the game is too hard. They are never used for advertising.</li>
 </ul>
 <h2 id="information-stored-on-your-device">Information stored on your device</h2>
 <p>The app stores your progress (completed levels and best moves), your lives and when the next one arrives, your settings, how many ads you have seen (to space them out and to limit rewarded ads to five a day) and whether you bought "Remove ads". This information stays on your device; we do not receive it. It is deleted when you uninstall the app, and you can reset your progress in the app under Settings.</p>
@@ -49,19 +50,23 @@ li { margin: 0.3rem 0; }
 <p>The app can tell you when your lives are full again. It asks for permission only after you first run out of lives, never when you first open the app. These are local notifications: the app schedules them on your device, and no push service, server or device token is involved. You can turn them off in your device's notification settings.</p>
 <h2 id="crash-reports-firebase-crashlytics">Crash reports (Firebase Crashlytics)</h2>
 <p>If the app crashes, Firebase Crashlytics, a service of Google, receives a crash report: the error and where in the app it happened, the app version, device model and operating system, and a random installation ID used to count how many installations a crash affects. Crash reports contain no personal information and are used only to find and fix bugs.</p>
+<h2 id="gameplay-analytics-google-analytics-for-firebase">Gameplay analytics (Google Analytics for Firebase)</h2>
+<p>To see which levels are too hard and where players stop, the app sends gameplay events to Google Analytics for Firebase, a service of Google: for example a level started, completed or left, the number of moves and the time it took, a hint used, coins earned or spent, a daily puzzle result, or a purchase started (the product, never payment details). Google also records basic device information (device model, operating system, app version, country from the IP address, language) and a random app instance ID.</p>
+<p>The events contain no name, email, advertising ID or other identifier of you, and they are never used for advertising: ad storage, ad user data and ad personalisation are always turned off for analytics. Where the law requires consent (for example in the EU and UK), analytics storage is turned on only if you agree to "Store and/or access information on a device" in the consent form; otherwise analytics runs in a limited mode that stores nothing on your device. You can change this at any time under Settings &gt; Privacy choices. Debug and test builds send nothing. See Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2 id="in-app-purchases-revenuecat">In-app purchases (RevenueCat)</h2>
-<p>The app offers "Remove ads", a one-time purchase. Payments are processed by Apple (App Store) or Google (Google Play); we never receive your payment card or billing details.</p>
+<p>The app offers "Remove ads", a one-time purchase, packs of in-game coins, and a starter pack (Remove ads plus coins). Coins can only be spent inside the game and have no value outside it. Payments are processed by Apple (App Store) or Google (Google Play); we never receive your payment card or billing details.</p>
 <p>Purchases are managed by RevenueCat, Inc., which helps the app verify and restore purchases. RevenueCat receives an anonymous app user ID generated on your device, your purchase history for this app (products, prices, transaction identifiers and dates), and basic device information such as operating system, app version, country and language. RevenueCat does not receive your name or email address from us. See RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
 <h2 id="what-we-do-not-do">What we do not do</h2>
 <ul>
 <li>We do not sell your personal information.</li>
-<li>We do not use analytics, push notifications or any server of our own.</li>
+<li>We do not use analytics for advertising, and we do not link it to you.</li>
+<li>We do not use push notifications or any server of our own.</li>
 <li>We do not collect your name, email address, contacts, photos or precise location.</li>
 </ul>
 <h2 id="children">Children</h2>
 <p>The app is not directed at children under 13 (or the equivalent minimum age in your country), and we do not knowingly collect personal data from children under 13. If you are a parent and believe your child has provided us with personal data, contact us at tipstone.app@gmail.com and we will delete it.</p>
 <h2 id="data-retention-and-deletion">Data retention and deletion</h2>
-<p>Data stored on your device stays until you uninstall the app or clear its data. Google and RevenueCat keep the information they receive according to their own policies; crash reports are kept by Crashlytics for 90 days. To ask RevenueCat to delete purchase data linked to your anonymous app user ID, contact us and we will forward the request.</p>
+<p>Data stored on your device stays until you uninstall the app or clear its data. Google and RevenueCat keep the information they receive according to their own policies; crash reports are kept by Crashlytics for 90 days, and analytics events by Google Analytics for 2 months. To ask RevenueCat to delete purchase data linked to your anonymous app user ID, contact us and we will forward the request.</p>
 <h2 id="your-rights">Your rights</h2>
 <p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you may have rights to access, correct, delete or object to the processing of your personal information. Since we do not hold personal information ourselves, most requests are best handled by the consent and tracking settings described above, or by contacting Google or RevenueCat directly. You can also contact us and we will help.</p>
 <p>You also have the right to lodge a complaint with a data protection authority: in Sweden the Swedish Authority for Privacy Protection (IMY, <a href="https://www.imy.se/en">https://www.imy.se/en</a>), elsewhere the authority in your country.</p>
